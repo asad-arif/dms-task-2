@@ -1,0 +1,120 @@
+.deck {
+  display: block;
+}
+
+.slide {
+  display: none;
+  width: min(980px, calc(100% - 48px));
+  margin: 24px auto 0;
+  flex: 1;
+}
+
+.slide.active { display: block; }
+
+.slide h1 {
+  font-size: 46px;
+  margin-bottom: 12px;
+}
+
+.slide h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.term {
+  margin: 0 0 14px;
+  color: var(--amber);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.plain {
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 0 0 14px;
+}
+
+.why, .does {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 10px 0;
+}
+
+.why strong, .does strong {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+ol.steps, ul.clean {
+  margin: 8px 0 0;
+  padding-left: 22px;
+}
+
+ol.steps li, ul.clean li { margin: 8px 0; }
+
+.formula {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  margin: 12px 0;
+}
+
+.bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: min(980px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 12px 0 18px;
+  background: var(--paper);
+}
+
+body { padding-bottom: 72px; }
+
+.bar button {
+  font: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.bar button:hover { border-color: var(--ink); }
+
+.count { color: var(--muted); }
+
+.words {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.words div {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.words strong { display: block; }
+
+.words span { color: var(--muted); font-size: 14px; }
+
+@media (max-width: 800px) {
+  .slide h1 { font-size: 32px; }
+  .plain { font-size: 18px; }
+  .words { grid-template-columns: 1fr; }
+}

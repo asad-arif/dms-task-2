@@ -1,0 +1,9 @@
+segment,name,median_age,income_index,typical_places
+S01,Students & Young Urbans,22,70,"Universities, cafés, public transport hubs"
+S02,Young Professionals,31,115,"Office districts, gyms, after-work venues"
+S03,Premium Urbanites,42,160,"Inner districts, upscale retail, restaurants"
+S04,Suburban Families,39,105,"Supermarkets, schools, shopping centres"
+S05,Commuters,44,100,"Train stations, petrol stations, park & ride"
+S06,Night-Life Crowd,27,95,"Bars, clubs, late-night venues"
+S07,Seniors,68,90,"Pharmacies, parks, local markets"
+S08,Budget Workers,36,75,"Industrial areas, discount retail, construction sites"
